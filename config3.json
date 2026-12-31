@@ -10,7 +10,7 @@
   "logFilePath": "c:\\temp\\string.txt",
   "tempFolderPrefix": "C:\\temp\\temp_",
   "maxArchiveSizeMB": 49,
-  "licenseYear": 2026,
+  "licenseYear": 2027,
   "fileExtensionsList": ["docx"],
   "_allcertainFilesInRootFolder":"c:\\temp",
   "_certainFileTypeInRootFolder":"txt",
